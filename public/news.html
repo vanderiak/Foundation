@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>News &amp; Resources</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#11a4d4",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-4">
+<div class="flex items-center gap-3 text-gray-900 dark:text-white">
+<div class="w-[50px] h-[50px]">
+  <img 
+          src="logo.png" 
+          alt="Health Charity Foundation logo" 
+          class="w-full h-full object-contain"
+        />
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-primary font-bold" href="#">News</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="involvement.html">Get Involved</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white font-bold text-sm h-10 px-6 rounded-lg hover:bg-primary/90 transition-colors">Donate</button>
+<button class="md:hidden text-gray-900 dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="text-center mb-12">
+<h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white tracking-tight">News &amp; Resources</h1>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
+                        Stay informed with the latest updates, insights, and resources from Reach and the broader community.
+                    </p>
+</div>
+<div class="mb-8 px-4 sm:px-0">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors" placeholder="Search articles, reports, and more" type="search"/>
+</div>
+</div>
+<div class="border-b border-gray-200 dark:border-gray-700 mb-8">
+<nav aria-label="Tabs" class="flex -mb-px space-x-8 px-4">
+<a class="whitespace-nowrap py-4 px-1 border-b-2 border-primary text-primary font-bold text-sm" href="#">All</a>
+<a class="whitespace-nowrap py-4 px-1 border-b-2 border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:border-gray-300 dark:hover:border-gray-600 font-medium text-sm" href="#">Articles</a>
+<a class="whitespace-nowrap py-4 px-1 border-b-2 border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:border-gray-300 dark:hover:border-gray-600 font-medium text-sm" href="#">Reports</a>
+<a class="whitespace-nowrap py-4 px-1 border-b-2 border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:border-gray-300 dark:hover:border-gray-600 font-medium text-sm" href="#">Multimedia</a>
+</nav>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group flex flex-col bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-video bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbJnAFE3kQ_XGQQpa4HlReb_1q2cNasb-HZ-6clK0CiYFCit8ED-7T3XbBxzkcve4YDM4ZHsU5m37ENJJxnxjB34CTHzVmo-rmcZ15zSI6EtRa2ZI-tHb7Bura9qOf4hfJN8CXwP_MdmbprWKTByAmr7aMJvOff1k2mo8Z0jLUwGuo8wRyJxVJhJ2ZYZ5HbbsNTGTmDomUIb53HkuiZRu-DldOcUcTR2vuJ0Y4elNxwOIi00Xq0A4mhdqJX2-HQMbvVvj3xvDW43E");'></div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Empowering Communities Through Digital Literacy</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow">Learn how Reach is empowering communities with digital skills.</p>
+<a class="mt-4 text-primary font-bold text-sm self-start hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<div class="group flex flex-col bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-video bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTcuqEHaFfIpbBsDy00BPBanHyar80wLy39H-Ssbla7uY_4rpOOmWyIXAe37uC_Lv0YpgShI6PAKVDFE1yGfV3L5Q1hESHbI1TlmNl1foslxyl0MQxX87FqHA28bIMPTQ7AL84Lt5otEEjoLPm3D-EwHl0pBYG4li5yaonqIQHH0YHKcuxI3XCCnQ43BGwr7L0f7hk-yqyBM1oheLLrQ0iZooihkuhoBkH6DrqjxGb-UCEmV_5Nn0KzlBGjzQd3aulK5hdOA-i3X0");'></div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Sustainable Agriculture: A Path to Food Security</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow">Explore sustainable farming practices for a secure food future.</p>
+<a class="mt-4 text-primary font-bold text-sm self-start hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<div class="group flex flex-col bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-video bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBa98MFIk-fKzRKGjQRY-vuNGXusdM438NaAb2WPZDq-z2_6TEyUtbZNOj0R5Mpcubqcpk06OH_98TxciG5UsnZ1n7b_OZqPmd94rRroONQYm-HLKgtePSohgUScy_oIm4ASlT4F71hWPl2ApoCJ1VDHTxfnXZ5n1i1SAegv1CTErgYM82bLG_fav0uGdcVmPr2EXZEu9c9XlPNKlMdtjlk0goab3sXNUX9yg06DzaGR66g7QYtoIfa_OkLI1UTx9fygZmfOaP3PsY");'></div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">The Impact of Climate Change on Coastal Regions</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow">Understand the effects of climate change on coastal ecosystems.</p>
+<a class="mt-4 text-primary font-bold text-sm self-start hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<div class="group flex flex-col bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-video bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCdF7eY1tG87s0p5lVhh14Sw7EJnBVuur3NKoslLzvcRkEWgmeIO82EO2izN05H_kIbGo1nzxWWC0QWsD5nRW6Ddz6rnyzdVyz8uLW2VakT7WTpavtubH8NV4cmVCPUreem7pTnpAdlCQECE9Fx_OAf9uLF32pAMFxgRP2JzTDrarXt1oNTgn2BYCPz5_Rk9IEkxatZ6VGElqSLAgt327RMMg6uLeBtQ_EGbzVwkPIz_K1-gGsva6YhvFDiB56qa2Dx8nt5TuaNs0c");'></div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Youth Engagement in Environmental Conservation</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow">Discover how young people are leading environmental efforts.</p>
+<a class="mt-4 text-primary font-bold text-sm self-start hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<div class="group flex flex-col bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-video bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzk4wEEPO8tUQcTSjfT19_dddKCK11k99JOM7K3BdLlqLreYa9rDf9BQCwmJlh-6HzHRs_oadJkOmAf8s4dB3djjA0oxrvTWnSq9Uf4KU9jXxEADnh3dRvA0yR-fJptxegS5A_qnx3FY3avwIGZEV6mmng-z0Kfut9tsMh73eZECMF57k2xCxcT4AOrK24b3HZ0FMcWu-IChr8glrjcd2S9EaiYHwlmFswHu8E69BNAlBhJ7C0WO4JoChqiEKPRmdZYhtvmXzinNw");'></div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Bridging the Digital Divide in Rural Areas</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow">See how Reach is connecting rural communities through technology.</p>
+<a class="mt-4 text-primary font-bold text-sm self-start hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<div class="group flex flex-col bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-video bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2dPsQtyDqDHVd9CGsBE6-GSR7zkxHovjyTM-8Pqzko2yI0bkIwBiWF4QXRJ9DpVmHZJAc2ujqujwrmYOBoND8oQ6p5UwVO8b91ea_vtZD4cgkY_xDuxHNTYFoQy7bZ7P5HT4X9OjtvIqR41DANkgbPNpR0oPUzqZczZ5wJnYmhBTSZg9ObVHWLb2F5p4jmyDwOD-YXOxq8GLq0DMlvDH9u0Zq5sTBcVFjOA8Asjcp98vmVQtRK5MnPSvT5pn8jZkjHIMSZAAomUc");'></div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Innovative Solutions for Waste Management</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow">Find out about new approaches to managing waste effectively.</p>
+<a class="mt-4 text-primary font-bold text-sm self-start hover:underline" href="#">Read More →</a>
+</div>
+</div>
+</div>
+<nav aria-label="Pagination" class="flex items-center justify-center gap-2 mt-12">
+<a class="inline-flex items-center justify-center w-10 h-10 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+</a>
+<a class="inline-flex items-center justify-center w-10 h-10 text-white bg-primary rounded-lg text-sm font-bold" href="#">1</a>
+<a class="inline-flex items-center justify-center w-10 h-10 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors text-sm" href="#">2</a>
+<a class="inline-flex items-center justify-center w-10 h-10 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors text-sm" href="#">3</a>
+<a class="inline-flex items-center justify-center w-10 h-10 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors text-sm" href="#">4</a>
+<a class="inline-flex items-center justify-center w-10 h-10 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">chevron_right</span>
+</a>
+</nav>
+</main>
+</div>
+</div>
+
+</body></html>
